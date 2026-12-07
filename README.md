@@ -4,6 +4,25 @@ AI 驱动的微信公众号智能日报 — 自动抓取、多维度评分、个
 
 > 每天从几十个公众号中，帮你筛出最值得读的几篇。
 
+## 两种用法
+
+| | 技能版（新） | 完整应用 |
+|---|---|---|
+| 适合谁 | 已经在用 Claude Code、Codex 这类 AI 助手的人 | 想每天定时推送到飞书、邮件等渠道的人 |
+| 要准备什么 | 只要 Python 3.8+，不用装依赖，不用 AI API key | 装依赖、配 AI 模型的 key、配推送渠道 |
+| 谁来评分 | 你正在用的 AI 助手，按固定规则评分、写日报 | 应用自己调 AI 模型 |
+| 在哪 | [`skills/wechat-radar/`](skills/wechat-radar/) | 本仓库根目录，见下方「快速开始」 |
+
+技能版安装：
+
+```bash
+npx skills add cathyzhang0905/wechat-radar
+```
+
+装好后对你的 AI 助手说「帮我做今天的公众号日报」。第一次会让你用微信扫码登录、选要关注的公众号、说几句你关心什么。
+
+**Skill version (new):** `skills/wechat-radar/` is a single-file agent skill for Claude Code, Codex and other agents that read `SKILL.md`. It follows the WeChat Official Accounts on your watchlist and has your agent write a personalised daily digest. Python standard library only, no AI API key.
+
 ## 功能
 
 - **公众号监控** — 自动抓取新文章（默认 24 小时内）
