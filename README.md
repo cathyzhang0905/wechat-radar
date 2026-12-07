@@ -222,7 +222,7 @@ wechat-radar/
 - [x] 用户反馈闭环（对照 Cubox 收藏/划线，生成命中率和漏报复盘）
 - [ ] 周报汇总（攒一周评分日志，周末出精选）
 - [ ] 更多信息源（RSS、Product Hunt、Hacker News，从公众号工具升级为信息雷达）
-- [ ] Claude Code / OpenClaw Skills 集成
+- [x] Claude Code / Codex 技能版（见 [`skills/wechat-radar/`](skills/wechat-radar/)）
 
 ## License
 
@@ -232,6 +232,6 @@ MIT
 
 ## About the builder
 
-Built by **Cathy** ([@cathyzhang0905](https://github.com/cathyzhang0905)) — AI-native PM. Senior PM at DiDi, pivoting to AI-native product roles. I build tools at the intersection of [agent oversight](https://github.com/cathyzhang0905/agent-cockpit) and [personal information processing](https://github.com/cathyzhang0905).
+Built by **Cathy** ([@cathyzhang0905](https://github.com/cathyzhang0905)) — AI-native PM. Ex-DiDi senior PM, now building AI-native products. I build tools at the intersection of [agent oversight](https://github.com/cathyzhang0905/agent-cockpit) and [personal information processing](https://github.com/cathyzhang0905).
 
 Interested in **agent collaboration / vertical agents / AI PM workflows / eval methodology**? Open an issue or reach me at [@cathyzhang0905](https://github.com/cathyzhang0905).
